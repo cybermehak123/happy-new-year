@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b1c">
+  <title>For My Chuzzi ❤️ | Happy New Year 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Dancing+Script:wght@600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="new year.css">
+</head>
+<body class="locked">
+
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <!-- ===== 1. OPENING ===== -->
+  <section id="opening" class="overlay">
+    <div class="opening-inner">
+      <div class="moon" aria-hidden="true"></div>
+      <h1 class="fade d1">Hey My Chuzzi! ❤️</h1>
+      <p class="fade d2">Someone special has prepared a little surprise for you...</p>
+      <p class="fade d3 soft">"Before the year begins, there's something I want you to know."</p>
+      <button id="openBtn" class="btn fade d4">Open Your Surprise ✨</button>
+    </div>
+  </section>
+
+  <!-- ===== 2. COUNTDOWN ===== -->
+  <section id="countdown" class="overlay hidden">
+    <div id="countNumber" aria-live="polite">3</div>
+    <div id="welcome" class="hidden">
+      <h2>Welcome to 2027,<br>My Chuzzi! ❤️</h2>
+      <p>A brand new chapter, and I want you in every page of it.</p>
+      <button id="enterBtn" class="btn">Step Into Our World ✨</button>
+    </div>
+  </section>
+
+  <nav id="nav">
+    <a href="#gallery">Our World</a>
+    <a href="#memories">Memories</a>
+    <a href="#videos">Videos</a>
+    <a href="#letter">Letter</a>
+    <a href="#wishes">Wishes</a>
+    <a href="#gift">Gift</a>
+    <a href="#finale">Finale</a>
+  </nav>
+
+  <main>
+    <!-- ===== 3. GALLERY ===== -->
+    <section id="gallery" class="section">
+      <header class="heading reveal">
+        <h2>Our Little World</h2>
+        <p>Every picture holds a feeling I never want to lose.</p>
+      </header>
+      <div class="gallery">
+        <figure class="photo tall reveal">
+          <button class="frame" type="button"><img src="images/photo1.jpg" alt="Our memory 1"><span class="fallback">♡<small>photo1.jpg</small></span></button>
+          <figcaption>My favourite kind of view</figcaption>
+        </figure>
+        <figure class="photo reveal">
+          <button class="frame" type="button"><img src="images/photo2.jpg" alt="Our memory 2"><span class="fallback">♡<small>photo2.jpg</small></span></button>
+          <figcaption>That smile, always</figcaption>
+        </figure>
+        <figure class="photo reveal">
+          <button class="frame" type="button"><img src="images/photo3.jpg" alt="Our memory 3"><span class="fallback">♡<small>photo3.jpg</small></span></button>
+          <figcaption>A moment I kept</figcaption>
+        </figure>
+        <figure class="photo wide reveal">
+          <button class="frame" type="button"><img src="images/photo4.jpg" alt="Our memory 4"><span class="fallback">♡<small>photo4.jpg</small></span></button>
+          <figcaption>Where time felt slower</figcaption>
+        </figure>
+        <figure class="photo reveal">
+          <button class="frame" type="button"><img src="images/photo5.jpg" alt="Our memory 5"><span class="fallback">♡<small>photo5.jpg</small></span></button>
+          <figcaption>Simply us</figcaption>
+        </figure>
+        <figure class="photo wide reveal">
+          <button class="frame" type="button"><img src="images/photo6.jpg" alt="Our memory 6"><span class="fallback">♡<small>photo6.jpg</small></span></button>
+          <figcaption>To many more like this</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 4. TIMELINE (yahan dates aur descriptions edit karein) ===== -->
+    <section id="memories" class="section">
+      <header class="heading reveal">
+        <h2>Our Memories</h2>
+        <p>A little journey of the moments that became precious.</p>
+      </header>
+      <div class="timeline">
+        <article class="memory reveal">
+          <div class="frame"><img src="images/photo1.jpg" alt="A Beautiful Beginning"><span class="fallback">♡</span></div>
+          <div class="memory-text">
+            <time>Add date: DD Month YYYY</time>
+            <h3>A Beautiful Beginning</h3>
+            <p>I didn't know then how important you would become. Some beginnings are quiet, and they still change everything.</p>
+          </div>
+        </article>
+        <article class="memory reveal">
+          <div class="frame"><img src="images/photo2.jpg" alt="Little Moments, Big Memories"><span class="fallback">♡</span></div>
+          <div class="memory-text">
+            <time>Add date: DD Month YYYY</time>
+            <h3>Little Moments, Big Memories</h3>
+            <p>The small talks, the silly jokes, the ordinary days. Somehow they became the ones I replay the most.</p>
+          </div>
+        </article>
+        <article class="memory reveal">
+          <div class="frame"><img src="images/photo3.jpg" alt="Smiles I Never Want to Forget"><span class="fallback">♡</span></div>
+          <div class="memory-text">
+            <time>Add date: DD Month YYYY</time>
+            <h3>Smiles I Never Want to Forget</h3>
+            <p>When you smile, everything feels a little lighter. I wish you could see it the way I do.</p>
+          </div>
+        </article>
+        <article class="memory reveal">
+          <div class="frame"><img src="images/photo4.jpg" alt="My Favourite Person"><span class="fallback">♡</span></div>
+          <div class="memory-text">
+            <time>Add date: DD Month YYYY</time>
+            <h3>My Favourite Person</h3>
+            <p>Out of everyone, you are the one I want to tell everything to. My Chuzzi.</p>
+          </div>
+        </article>
+        <article class="memory reveal">
+          <div class="frame"><img src="images/photo5.jpg" alt="More Memories to Make Together"><span class="fallback">♡</span></div>
+          <div class="memory-text">
+            <time>2027 and beyond</time>
+            <h3>More Memories to Make Together</h3>
+            <p>The best pages are still empty, and I can't wait to fill them with you.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 5. VIDEOS ===== -->
+    <section id="videos" class="section">
+      <header class="heading reveal">
+        <h2>Moments That Speak</h2>
+        <p>Some feelings are better heard and seen.</p>
+      </header>
+      <div class="videos">
+        <figure class="video-card glass reveal">
+          <div class="player">
+            <video src="videos/video1.mp4#t=0.1" preload="metadata" playsinline></video>
+            <button class="play" type="button" aria-label="Play video 1">▶</button>
+            <span class="missing">Add videos/video1.mp4</span>
+          </div>
+          <figcaption>A moment I watch again and again</figcaption>
+        </figure>
+        <figure class="video-card glass reveal">
+          <div class="player">
+            <video src="videos/video2.mp4#t=0.1" preload="metadata" playsinline></video>
+            <button class="play" type="button" aria-label="Play video 2">▶</button>
+            <span class="missing">Add videos/video2.mp4</span>
+          </div>
+          <figcaption>Your laugh, my favourite sound</figcaption>
+        </figure>
+        <figure class="video-card glass reveal">
+          <div class="player">
+            <video src="videos/video3.mp4#t=0.1" preload="metadata" playsinline></video>
+            <button class="play" type="button" aria-label="Play video 3">▶</button>
+            <span class="missing">Add videos/video3.mp4</span>
+          </div>
+          <figcaption>Us, just being us</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 6. LETTER ===== -->
+    <section id="letter" class="section">
+      <header class="heading reveal">
+        <h2>A Letter From Mikku</h2>
+        <p>Tap the envelope, my love.</p>
+      </header>
+
+      <button id="envelope" class="envelope reveal" type="button" aria-label="Open the letter">
+        <span class="env-paper"></span>
+        <span class="env-front"></span>
+        <span class="env-flap"></span>
+        <span class="seal">❤</span>
+        <span class="env-text">To My Dearest Chuzzi,<br>From Your Mikku ❤️</span>
+      </button>
+
+      <article id="letterPaper" class="paper hidden">
+        <p class="script">My dearest Chuzzi,</p>
+        <p>I've been trying to find the right words, and I think the truth is simple: you are so special to me, Abdul Rehman. Not because of one big thing, but because of who you are, and how life feels warmer with you in it.</p>
+        <p>Your happiness matters to me more than I usually manage to say. When you are smiling, something in me settles. When you are tired or worried, I wish I could take some of that weight and carry it with you.</p>
+        <p>Thank you for being in my life. Thank you for the conversations, the laughter, the patience, and even the little moments you may not remember. I remember them, and I am grateful for every one.</p>
+        <p>In 2027, I want more of us. More memories, more silly jokes, more photos we'll look back on, and more days where just being together is enough.</p>
+        <p>And I want you to reach everything you dream of. On the days you doubt yourself, please remember there is someone who believes in you completely. I'll be cheering the loudest.</p>
+        <p>Happy New Year, my Chuzzi. You mean more to me than this little website could ever hold.</p>
+        <p class="script sign">Always yours,<br>Mikku ❤️</p>
+      </article>
+    </section>
+
+    <!-- ===== 7. WISHES ===== -->
+    <section id="wishes" class="section">
+      <header class="heading reveal">
+        <h2>My Wishes For You, 2027</h2>
+        <p>Tap each golden card.</p>
+      </header>
+      <div class="wishes">
+        <button class="wish reveal" type="button"><span class="inner"><span class="face front"><b>☀️</b>Happiness</span><span class="face back">May your smile never fade.</span></span></button>
+        <button class="wish reveal" type="button"><span class="inner"><span class="face front"><b>🏆</b>Success</span><span class="face back">May every dream come closer.</span></span></button>
+        <button class="wish reveal" type="button"><span class="inner"><span class="face front"><b>🕊️</b>Peace</span><span class="face back">May your heart always feel peaceful.</span></span></button>
+        <button class="wish reveal" type="button"><span class="inner"><span class="face front"><b>🌿</b>Health</span><span class="face back">May you always stay healthy.</span></span></button>
+        <button class="wish reveal" type="button"><span class="inner"><span class="face front"><b>💛</b>Love</span><span class="face back">May you always feel special and appreciated.</span></span></button>
+      </div>
+    </section>
+
+    <!-- ===== 8. GIFT ===== -->
+    <section id="gift" class="section center">
+      <header class="heading reveal">
+        <h2>A Little Surprise</h2>
+        <p>Go on, open it.</p>
+      </header>
+      <button id="giftBox" class="gift reveal" type="button" aria-label="Open the gift">
+        <span class="lid"><span class="bow"></span></span>
+        <span class="box"></span>
+      </button>
+      <p id="giftMessage" class="gift-message glass hidden">"Chuzzi, no matter what this new year brings, I hope it brings you countless reasons to smile. You deserve all the beautiful things in this world."</p>
+    </section>
+
+    <!-- ===== 9. FINALE ===== -->
+    <section id="finale">
+      <div class="finale-inner">
+        <h2 class="grand reveal">HAPPY NEW YEAR<span>2027</span></h2>
+        <h3 class="name reveal">MY DEAREST ABDUL REHMAN ❤️</h3>
+        <p class="promise reveal">365 new days, 365 new chances to smile, grow and make beautiful memories.</p>
+        <p class="handwritten reveal">"The best part of entering another year isn't the calendar changing, it's having someone who makes every year feel special. And Chuzzi, you're that someone for your Mikku." 🥹❤️</p>
+        <p class="forever reveal">Forever your Mikku,<br>For her favourite Chuzzi. ❤️</p>
+        <button id="againBtn" class="btn reveal" type="button">Celebrate Again 🎆</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="hidden" role="dialog" aria-modal="true">
+    <button class="lb-btn lb-close" type="button" aria-label="Close">✕</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous">‹</button>
+    <figure>
+      <img id="lbImage" alt="">
+      <div id="lbFallback" class="hidden">♡<small></small></div>
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" type="button" aria-label="Next">›</button>
+  </div>
+
+  <script src="new year.js"></script>
+</body>
+</html>
